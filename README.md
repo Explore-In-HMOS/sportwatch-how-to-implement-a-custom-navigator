@@ -2,7 +2,7 @@
 
 # How To Implement a Custom Navigator
 
-A tiny stack-based router for HarmonyOS / OpenHarmony **lite wearable** apps,
+A tiny stack-based router for HarmonyOS / OpenHarmony **SportWatch** apps,
 where `router.push` / `router.back` don't work.
 
 ```js
@@ -21,7 +21,7 @@ customRouter.pushReplace(uri, params)  // replace the current page
 </div>
 
 # Use Cases
-- Easier and cleaner page navigation for lite wearables
+- Easier and cleaner page navigation for SportWatch devices
 
 # Technology
 ## Stack
